@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Nida Fathima</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* SKILLS SECTION */
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:2.5rem 8%;
+}
+
+.logo{
+    font-family:var(--font-serif);
+    font-size:1.6rem;
+    font-weight:600;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:2.5rem;
+}
+
+.nav-links a{
+    text-decoration:none;
+    font-family:var(--font-serif);
+    color:#9ca3af;
+    font-size:1.1rem;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:white;
+}
+
+.nav-links a.active{
+    color:white;
+}
+
+.nav-btn{
+    border:1px solid rgba(255,255,255,.2);
+    padding:.7rem 1.5rem;
+    border-radius:50px;
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+    background:rgba(255,255,255,.03);
+    backdrop-filter:blur(8px);
+}
+
+.nav-btn:hover{
+    background:white;
+    color:#051329;
+}
+.skills-container{
+    max-width:1200px;
+    margin:10px auto;
+    padding:0 8%;
+}
+.section-title{
+    font-family:var(--font-serif);
+    font-size:4rem;
+    text-align:center;
+    margin-bottom:15px;
+    font-weight:400;
+}
+
+.section-subtitle{
+    color:var(--text-muted);
+    text-align:center;
+    max-width:650px;
+    margin:0 auto 70px;
+    line-height:1.8;
+}
+
+/* GRID */
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+/* CARD */
+
+.skill-card{
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+
+    border-radius: 25px;
+    padding: 35px 25px;
+
+    text-align: center;
+
+    transition: .4s ease;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.3);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+
+    border-color:#14b8a6;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.5),
+    0 0 25px rgba(20,184,166,.4);
+}
+
+.skill-card i{
+    font-size:4rem;
+    margin-bottom:20px;
+
+    color:#14b8a6;
+}
+
+.skill-card h3{
+    font-size:1.4rem;
+    margin-bottom:15px;
+}
+
+.skill-card p{
+    color:var(--text-muted);
+    line-height:1.7;
+    font-size:.95rem;
+}
+
+.level{
+    display: inline-block;
+    margin-top: auto;      /* Pushes the badge to the bottom */
+    align-self: center;    /* Keeps it centered */
+
+    padding: 8px 18px;
+    border-radius: 30px;
+
+    background: rgba(20,184,166,.12);
+    border: 1px solid rgba(20,184,166,.3);
+
+    color: #14b8a6;
+    font-size: .85rem;
+}
+body{
+    margin:0;
+    padding:0;
+    color:white;
+    font-family:var(--font-sans);
+    background:linear-gradient(
+        135deg,
+        #051329 0%,
+        #031c1b 50%,
+        #02241f 100%
+    );
+    min-height:100vh;
+}
+    </style>
+</head>
+<body>
+    <nav>
+    <div class="logo">N.F</div>
+
+    <ul class="nav-links">
+            <li><a href="index.html"><h2>Home</h2></a></li>
+            <li><a href="about.html"><h2>About</h2></a></li>
+            <li><a href="skills.html" class="active"><h2>Skills</h2></a></li>
+            <li><a href="projects.html"><h2>Projects</h2></a></li>
+            <li><a href="contact.html"><h2>Contact</h2></a></li>
+    </ul>
+
+    <a href="contact.html" class="nav-btn">Hire Me</a>
+</nav>
+
+    <main class="skills-container">
+        <h2 class="section-title">What Do I Offer</h2>
+        <p class="section-subtitle">Deep expertise across interface structures and web deployment ecosystem</p>
+        
+        <div class="skills-grid">
+
+    <div class="skill-card">
+        <i class="fab fa-html5"></i>
+        <h3>HTML5</h3>
+        <p>Building structured, semantic and accessible web pages.</p>
+        <span class="level">Advanced</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fab fa-css3-alt"></i>
+        <h3>CSS</h3>
+        <p>Creating responsive layouts, animations and modern UI designs.</p>
+        <span class="level">Advanced</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fab fa-js"></i>
+        <h3>JavaScript</h3>
+        <p>Developing interactive and dynamic user experiences.</p>
+        <span class="level">Intermediate</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fab fa-react"></i>
+        <h3>React</h3>
+        <p>Building reusable components and modern web applications.</p>
+        <span class="level">Learning</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fas fa-mobile-alt"></i>
+        <h3>Responsive Design</h3>
+        <p>Creating websites that work perfectly on all devices.</p>
+        <span class="level">Advanced</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fas fa-palette"></i>
+        <h3>UI Design</h3>
+        <p>Designing elegant interfaces with strong visual hierarchy.</p>
+        <span class="level">Creative</span>
+    </div>
+    
+    <div class="skill-card">
+        <i class="fas fa-database"></i>
+        <h3>MySQL</h3>
+        <p>Designing and managing relational databases efficiently.</p>
+        <span class="level">Intermediate</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fas fa-code"></i>
+        <h3>C Programming</h3>
+        <p>Building strong programming fundamentals and problem-solving skills.</p>
+        <span class="level">Advanced</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fab fa-python"></i>
+        <h3>Python</h3>
+        <p>Developing scripts, automation tools, and beginner-level applications.</p>
+        <span class="level">Intermediate</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fas fa-paint-brush"></i>
+        <h3>Canva</h3>
+        <p>Designing presentations, social media graphics, and visual content.</p>
+        <span class="level">Creative</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fas fa-terminal"></i>
+        <h3>VS Code</h3>
+        <p>Using Visual Studio Code for efficient web development and debugging.</p>
+        <span class="level">Advanced</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fas fa-globe"></i>
+        <h3>Web Development</h3>
+        <p>Building responsive and interactive websites using modern technologies.</p>
+        <span class="level">Advanced</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fas fa-lightbulb"></i>
+        <h3>Problem Solving</h3>
+        <p>Analyzing challenges and developing efficient technical solutions.</p>
+        <span class="level">Advanced</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fas fa-users"></i>
+        <h3>Team Collaboration</h3>
+        <p>Working effectively in teams using communication and coordination skills.</p>
+        <span class="level">Professional</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fas fa-chart-line"></i>
+        <h3>Data Science</h3>
+        <p>Analyzing data, building predictive models, and extracting meaningful insights using modern tools and techniques.</p>
+        <span class="level">Learning</span>
+    </div>
+
+    <div class="skill-card">
+        <i class="fas fa-cube"></i>
+        <h3>3D Modeling</h3>
+        <p>Creating and editing 3D models for products, environments, and interactive digital experiences.</p>
+        <span class="level">Intermediate</span>
+    </div>
+</div>
+</main>
+</body>
+</html>

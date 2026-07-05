@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact | Nida Fathima</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap');
+
+:root{
+    --text-main:#ffffff;
+    --text-muted:#a0aec0;
+    --font-serif:'Playfair Display',serif;
+    --font-sans:'Inter',sans-serif;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    color:white;
+    font-family:var(--font-sans);
+    background:linear-gradient(
+        135deg,
+        #051329 0%,
+        #031c1b 50%,
+        #02241f 100%
+    );
+    min-height:100vh;
+}
+
+/* NAVBAR */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:2.5rem 8%;
+}
+
+.logo{
+    font-family:var(--font-serif);
+    font-size:1.6rem;
+    font-weight:600;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:2.5rem;
+}
+
+.nav-links a{
+    text-decoration:none;
+    font-family:var(--font-serif);
+    color:var(--text-muted);
+    font-size:0.9rem;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+    color:white;
+}
+
+.nav-btn{
+    border:1px solid rgba(255,255,255,.2);
+    padding:.7rem 1.5rem;
+    border-radius:50px;
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+    background:rgba(255,255,255,.03);
+    backdrop-filter:blur(8px);
+}
+
+.nav-btn:hover{
+    background:white;
+    color:#051329;
+}
+
+/* CONTACT SECTION */
+
+.contact-section{
+    max-width:1200px;
+    margin:50px auto;
+    padding:0 8%;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+/* LEFT SIDE */
+
+.contact-content h1{
+    font-family:var(--font-serif);
+    font-size:4rem;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.contact-content p{
+    color:var(--text-muted);
+    line-height:1.9;
+    margin-bottom:35px;
+}
+
+.contact-info{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-info div{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    color:var(--text-muted);
+}
+
+.contact-info i{
+    color:#14b8a6;
+    font-size:1.2rem;
+}
+
+/* FORM CARD */
+
+.contact-form{
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+
+    border-radius:30px;
+    padding:40px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.3);
+}
+
+.form-group{
+    margin-bottom:25px;
+}
+
+.form-control{
+    width:100%;
+    padding:16px 18px;
+
+    border:none;
+    outline:none;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.05);
+
+    color:white;
+
+    font-size:1rem;
+}
+
+.form-control::placeholder{
+    color:var(--text-muted);
+}
+
+textarea.form-control{
+    height:150px;
+    resize:none;
+}
+
+.submit-btn{
+    width:100%;
+    border:none;
+
+    padding:16px;
+
+    border-radius:50px;
+
+    background:#14b8a6;
+    color:white;
+
+    font-size:1rem;
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.submit-btn:hover{
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 25px rgba(20,184,166,.5);
+}
+
+/* SOCIAL LINKS */
+
+.social-links{
+    margin-top:30px;
+    display:flex;
+    gap:20px;
+}
+
+.social-links a{
+    width:45px;
+    height:45px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.05);
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.social-links a:hover{
+    background:#14b8a6;
+    transform:translateY(-5px);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.contact-section{
+    grid-template-columns:1fr;
+}
+
+.contact-content h1{
+    font-size:3rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">N.F</div>
+
+<ul class="nav-links">
+ <li><a href="index.html"><h2>Home</h2></a></li>
+            <li><a href="about.html"><h2>About</h2></a></li>
+            <li><a href="skills.html"><h2>Skills</h2></a></li>
+            <li><a href="projects.html"><h2>Projects</h2></a></li>
+            <li><a href="contact.html" class="active"><h2>Contact</h2></a></li>
+</ul>
+
+<a href="contact.html" class="nav-btn">Hire Me</a>
+
+</nav>
+
+<section class="contact-section">
+
+<div class="contact-content">
+
+<h1>Let's Work Together.</h1>
+
+<p>
+Have a project in mind or want to collaborate?
+Feel free to reach out and let's create something amazing together.
+</p>
+
+<div class="contact-info">
+
+<div>
+<i class="fas fa-envelope"></i>
+<span>yourmail@gmail.com</span>
+</div>
+
+<div>
+<i class="fas fa-phone"></i>
+<span>+91 XXXXX XXXXX</span>
+</div>
+
+<div>
+<i class="fas fa-location-dot"></i>
+<span>Bangalore, India</span>
+</div>
+
+</div>
+
+<div class="social-links">
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+<a href="#"><i class="fab fa-github"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-twitter"></i></a>
+</div>
+
+</div>
+
+<form class="contact-form">
+
+<div class="form-group">
+<input type="text" class="form-control" placeholder="Your Name">
+</div>
+
+<div class="form-group">
+<input type="email" class="form-control" placeholder="Your Email">
+</div>
+
+<div class="form-group">
+<input type="text" class="form-control" placeholder="Subject">
+</div>
+
+<div class="form-group">
+<textarea class="form-control" placeholder="Your Message"></textarea>
+</div>
+
+<button class="submit-btn">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+</body>
+</html>

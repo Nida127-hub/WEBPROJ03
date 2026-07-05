@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Projects | Nida Fathima</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap');
+
+:root{
+    --text-main:#ffffff;
+    --text-muted:#a0aec0;
+    --font-serif:'Playfair Display',serif;
+    --font-sans:'Inter',sans-serif;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    color:white;
+    font-family:var(--font-sans);
+    background:linear-gradient(
+        135deg,
+        #051329 0%,
+        #031c1b 50%,
+        #02241f 100%
+    );
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:2.5rem 8%;
+}
+
+.logo{
+    font-family:var(--font-serif);
+    font-size:1.6rem;
+    font-weight:600;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:2.5rem;
+}
+
+.nav-links a{
+    text-decoration:none;
+    font-family:var(--font-serif);
+    color:var(--text-muted);
+    font-size:0.9rem;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+    color:white;
+}
+
+.nav-btn{
+    border:1px solid rgba(255,255,255,.2);
+    padding:.7rem 1.5rem;
+    border-radius:50px;
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+    background:rgba(255,255,255,.03);
+    backdrop-filter:blur(8px);
+}
+
+.nav-btn:hover{
+    background:white;
+    color:#051329;
+}
+
+/* HEADER */
+
+.projects-wrapper{
+    max-width:1300px;
+    margin:30px auto 80px;
+    padding:0 8%;
+}
+
+.page-header{
+    font-family:var(--font-serif);
+    font-size:4.5rem;
+    font-weight:400;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.page-subtitle{
+    text-align:center;
+    color:var(--text-muted);
+    max-width:700px;
+    margin:0 auto 80px;
+    line-height:1.8;
+}
+
+/* PROJECT GRID */
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(420px,1fr));
+    gap:40px;
+}
+
+/* PROJECT CARD */
+
+.project-card{
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:25px;
+    overflow:hidden;
+    text-decoration:none;
+    color:white;
+    backdrop-filter:blur(15px);
+
+    transition:.4s ease;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.35);
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+
+    border-color:#14b8a6;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.5),
+    0 0 25px rgba(20,184,166,.4);
+}
+
+.project-img-holder{
+    height:260px;
+    overflow:hidden;
+}
+
+.project-img-holder img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.project-card:hover img{
+    transform:scale(1.08);
+}
+
+.project-content{
+    padding:25px;
+}
+
+.project-title{
+    font-family:var(--font-serif);
+    font-size:1.8rem;
+    margin-bottom:12px;
+}
+
+.project-desc{
+    color:var(--text-muted);
+    line-height:1.8;
+    margin-bottom:18px;
+}
+
+.project-tech{
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:rgba(20,184,166,.12);
+
+    border:1px solid rgba(20,184,166,.3);
+
+    color:#14b8a6;
+
+    font-size:.85rem;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:1rem;
+    }
+
+    .page-header{
+        font-size:3rem;
+    }
+
+    .projects-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">N.F</div>
+
+   <ul class="nav-links">
+            <li><a href="index.html"><h2>Home</h2></a></li>
+            <li><a href="about.html"><h2>About</h2></a></li>
+            <li><a href="skills.html"><h2>Skills</h2></a></li>
+            <li><a href="projects.html" class="active"><h2>Projects</h2></a></li>
+            <li><a href="contact.html"><h2>Contact</h2></a></li>
+    </ul>
+
+
+    <a href="contact.html" class="nav-btn">Hire Me</a>
+
+</nav>
+
+<main class="projects-wrapper">
+
+    <h1 class="page-header">Selected Work</h1>
+
+    <p class="page-subtitle">
+        A collection of projects showcasing my creativity,
+        design thinking and front-end development skills.
+    </p>
+
+    <div class="projects-grid">
+
+        <a href="#" class="project-card">
+
+            <div class="project-img-holder">
+                <img src="https://images.pexels.com/photos/34292518/pexels-photo-34292518.jpeg" alt="BookHive Project">
+            </div>
+
+            <div class="project-content">
+                <a href="https://bookkhiveeeee.netlify.app/"><h3 class="project-title">BookHive</h3></a>
+
+                <p class="project-desc">
+                    A modern online bookstore featuring responsive layouts,
+                    category browsing and a premium user experience.
+                </p>
+
+                <span class="project-tech">
+                    HTML • CSS • Responsive Design
+                </span>
+            </div>
+
+        </a>
+
+        <a href="#" class="project-card">
+
+            <div class="project-img-holder">
+               <img src="https://images.pexels.com/photos/16140963/pexels-photo-16140963.jpeg" alt="Coffee Shop Website">
+            </div>
+
+            <div class="project-content">
+                <a href="https://thecoffeecornerr.netlify.app/"><h3 class="project-title">Coffee Shop Website</h3></a>
+
+                <p class="project-desc">
+                    A stylish café website with elegant layouts,
+                    smooth user experience and modern design aesthetics.
+                </p>
+
+                <span class="project-tech">
+                    HTML • CSS • UI Design
+                </span>
+            </div>
+
+        </a>
+
+        <a href="#" class="project-card">
+
+            <div class="project-img-holder">
+                <img src="https://images.pexels.com/photos/8368031/pexels-photo-8368031.jpeg" alt="Portfolio Website">
+            </div>
+
+            <div class="project-content">
+                <a href="index.html"><h3 class="project-title">Personal Portfolio</h3></a>
+
+                <p class="project-desc">
+                    A premium personal portfolio showcasing skills,
+                    projects and achievements with modern visual effects.
+                </p>
+
+                <span class="project-tech">
+                    HTML • CSS • Front-End
+                </span>
+            </div>
+
+        </a>
+
+        <a href="#" class="project-card">
+
+            <div class="project-img-holder">
+                <img src="https://motivationalfact.com/wp-content/uploads/2025/03/Deep-Dive-into-the-Tech-Behind-Futuristic-Devices.webp" alt="Future Project">
+            </div>
+
+            <div class="project-content">
+                <a href="https://technovaaaa.netlify.app/"><h3 class="project-title">Upcoming Project</h3></a>
+
+                <p class="project-desc">
+                    More exciting projects are currently in development.
+                    Stay tuned for future updates and innovations.
+                </p>
+
+                <span class="project-tech">
+                    Coming Soon
+                </span>
+            </div>
+
+        </a>
+
+    </div>
+
+</main>
+
+</body>
+</html>
